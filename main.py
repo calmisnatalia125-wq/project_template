@@ -19,3 +19,24 @@ def print_title():
 if __name__ == "__main__":
     print_title()
 
+
+import csv
+
+def load_reviews():
+    file_path = "data/disneyland_reviews.csv"
+    reviews = []
+
+    with open(file_path, newline="", encoding="utf-8") as csvfile:
+        reader = csv.reader(csvfile)
+        next(reader)
+        for row in reader:
+            reviews.append(row)
+
+    print("Data loaded successfully.")
+    print(f"Total number of reviews: {len(reviews)}")
+
+if __name__ == "__main__":
+    print_title()
+    load_reviews()
+
+
