@@ -1,0 +1,18 @@
+Disneyland_HongKong
+  number_of_reviews: 9617
+  number_of_positive_reviews: 7744
+  average_rating: 4.20
+  number_of_countries: 115
+
+Disneyland_California
+  number_of_reviews: 19406
+  number_of_positive_reviews: 16499
+  average_rating: 4.41
+  number_of_countries: 111
+
+Disneyland_Paris
+  number_of_reviews: 13629
+  number_of_positive_reviews: 9674
+  average_rating: 3.96
+  number_of_countries: 132
+
